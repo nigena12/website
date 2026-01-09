@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quadratic Solver Without Conditions</title>
+</head>
+
+<body>
+
+<h2>Quadratic Equation: 2x² + 4x + 6 = 0</h2>
+
+<script>
+// Coefficients
+let a = 2;
+let b = 4;
+let c = 6;
+
+// Delta (Δ)
+let delta = b*b - 4*a*c;
+
+// Solve without conditions
+let real = -b / (2 * a);
+let imag = Math.sqrt(-delta) / (2 * a);
+
+// Display using document.write
+document.write("Delta = " + delta + "<br>");
+document.write("x1 = " + real + " + " + imag + "i<br>");
+document.write("x2 = " + real + " - " + imag + "i<br>");
+</script>
+
+</body>
+</html>
